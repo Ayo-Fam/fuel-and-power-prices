@@ -1,0 +1,175 @@
+fuel-and-power-prices|1|2026-12-27
+canada|2026-11
+gas|St. John's, Newfoundland and Labrador|1773|1834|2494
+gas|Charlottetown and Summerside, Prince Edward Island|1678|1867|2395
+gas|Halifax, Nova Scotia|1634|1813|2434
+gas|Saint John, New Brunswick|1638|1961|2476
+gas|Québec, Quebec|1701|1968|2745
+gas|Montréal, Quebec|1688|1958|2710
+gas|Ottawa-Gatineau, Ontario part, Ontario/Quebec|1498|1803|2360
+gas|Toronto, Ontario|1559|1874|2310
+gas|Thunder Bay, Ontario|1568|1875|-
+gas|Winnipeg, Manitoba|1407|1670|2390
+gas|Regina, Saskatchewan|1396|1655|2328
+gas|Saskatoon, Saskatchewan|1444|1709|2345
+gas|Edmonton, Alberta|1260|1534|2175
+gas|Calgary, Alberta|1276|1539|2137
+gas|Vancouver, British Columbia|1851|2113|2623
+gas|Victoria, British Columbia|1874|2143|2587
+gas|Whitehorse, Yukon|1853|1990|2575
+gas|Yellowknife, Northwest Territories|1730|1980|2336
+america|2026-12-21
+area|Central Atlantic|3518|4380|5469
+area|Gulf Coast|2920|3812|4438
+area|Lower Atlantic|3124|4028|4718
+area|Midwest|3028|4139|4603
+area|New England|3326|4371|5404
+area|Rocky Mountain|2975|3638|4695
+area|West Coast|4439|5138|5680
+area|California|4988|5466|6293
+area|Colorado|2861|3597|-
+area|Florida|3227|4045|-
+area|Massachusetts|3269|4322|-
+area|Minnesota|2978|3896|-
+area|New York|3521|4409|-
+area|Ohio|2622|3798|-
+area|Texas|2887|3772|-
+area|Washington|4060|4612|-
+area|Boston|3301|4307|-
+area|Chicago|3686|4930|-
+area|Cleveland|2682|3994|-
+area|Denver|2813|3605|-
+area|Houston|2873|3863|-
+area|Los Angeles|4938|5385|-
+area|Miami|3276|4092|-
+area|New York City|3379|4319|-
+area|San Francisco|5069|5560|-
+area|Seattle|4368|4909|-
+area|West Coast Except California|-|-|5150
+homes|2026-10
+home|Alabama|1680
+home|Alaska|2854
+home|Arizona|1546
+home|Arkansas|1384
+home|California|3278
+home|Colorado|1704
+home|Connecticut|2526
+home|Delaware|1990
+home|District of Columbia|2666
+home|Florida|1538
+home|Georgia|1511
+home|Hawaii|4968
+home|Idaho|1325
+home|Illinois|1995
+home|Indiana|1814
+home|Iowa|1445
+home|Kansas|1545
+home|Kentucky|1417
+home|Louisiana|1350
+home|Maine|3044
+home|Maryland|2220
+home|Massachusetts|3094
+home|Michigan|2284
+home|Minnesota|1580
+home|Mississippi|1534
+home|Missouri|1346
+home|Montana|1512
+home|Nebraska|1373
+home|Nevada|1377
+home|New Hampshire|2924
+home|New Jersey|2336
+home|New Mexico|1615
+home|New York|2859
+home|North Carolina|1677
+home|North Dakota|1342
+home|Ohio|1977
+home|Oklahoma|1466
+home|Oregon|1637
+home|Pennsylvania|2214
+home|Rhode Island|3422
+home|South Carolina|1695
+home|South Dakota|1575
+home|Tennessee|1321
+home|Texas|1617
+home|Utah|1278
+home|Vermont|2577
+home|Virginia|1789
+home|Washington|1504
+home|West Virginia|1676
+home|Wisconsin|1894
+home|Wyoming|1575
+fuel|AT|EUR|1636|1893|2026-12-21
+fuel|BE|EUR|1692|1981|2026-12-21
+fuel|BG|EUR|1404|1668|2026-12-21
+fuel|CH|CHF|2000|2340|2026-11
+fuel|CY|EUR|1459|1818|2026-12-21
+fuel|CZ|CZK|37398|39012|2026-12-21
+fuel|DE|EUR|1904|2078|2026-12-21
+fuel|DK|DKK|15370|14350|2026-12-21
+fuel|EE|EUR|1633|1822|2026-12-21
+fuel|ES|EUR|1428|1606|2026-12-21
+fuel|FI|EUR|2073|2447|2026-12-21
+fuel|FR|EUR|1934|1892|2026-12-21
+fuel|GB|GBP|1483|1817|2026-12-21
+fuel|GR|EUR|1882|1798|2026-12-21
+fuel|HK|HKD|34720|36830|2026-12-27
+fuel|HR|EUR|1615|1825|2026-12-21
+fuel|HU|HUF|575292|654405|2026-12-21
+fuel|IE|EUR|1689|1867|2026-12-21
+fuel|IT|EUR|1868|2132|2026-12-21
+fuel|LT|EUR|1650|2037|2026-12-21
+fuel|LU|EUR|1558|1745|2026-12-21
+fuel|LV|EUR|1644|1824|2026-12-21
+fuel|MT|EUR|1340|1210|2026-12-21
+fuel|MY|MYR|3370|4220|2026-12-24
+fuel|NL|EUR|2088|2049|2026-12-21
+fuel|NO|NOK|23400|26460|2026-11
+fuel|PL|PLN|5802|6710|2026-12-21
+fuel|PT|EUR|1832|1906|2026-12-21
+fuel|RO|RON|8945|10163|2026-12-21
+fuel|SE|SEK|18245|22466|2026-12-21
+fuel|SI|EUR|1465|1683|2026-12-21
+fuel|SK|EUR|1543|1718|2026-12-21
+fuel|TW|TWD|32700|29900|2026-12-28
+fuel|UA|UAH|86670|102210|2026-11
+fuel|UY|UYU|88670|58680|2026-07
+power|AL|ALL|114000|2026-S1
+power|AT|EUR|3260|2026-S1
+power|BA|BAM|1946|2026-S1
+power|BE|EUR|3575|2026-S1
+power|BG|EUR|1341|2026-S1
+power|CH|CHF|2978|2026-11
+power|CY|EUR|2688|2026-S1
+power|CZ|CZK|70108|2026-S1
+power|DE|EUR|3618|2026-S1
+power|DK|DKK|17748|2026-S1
+power|EE|EUR|2118|2026-S1
+power|ES|EUR|2509|2026-S1
+power|FI|EUR|2694|2026-S1
+power|FR|EUR|2485|2026-S1
+power|GE|GEL|2292|2026-S1
+power|GR|EUR|2401|2026-S1
+power|HR|EUR|1816|2026-S1
+power|HU|HUF|424067|2026-S1
+power|IE|EUR|3871|2026-S1
+power|IS|ISK|299800|2026-S1
+power|IT|EUR|3142|2026-S1
+power|LI|CHF|2742|2026-S1
+power|LT|EUR|2162|2026-S1
+power|LU|EUR|2023|2026-S1
+power|LV|EUR|2415|2026-S1
+power|MD|MDL|37645|2026-S1
+power|ME|EUR|1039|2026-S1
+power|MK|MKD|72057|2026-S1
+power|MT|EUR|1268|2026-S1
+power|NL|EUR|2440|2026-S1
+power|NO|NOK|22262|2026-S1
+power|PL|PLN|12724|2026-S1
+power|PT|EUR|2367|2026-S1
+power|RO|RON|14584|2026-S1
+power|RS|RSD|140541|2026-S1
+power|SE|SEK|33038|2026-S1
+power|SI|EUR|2118|2026-S1
+power|SK|EUR|1985|2026-S1
+power|TR|TRY|34237|2026-S1
+end|174
