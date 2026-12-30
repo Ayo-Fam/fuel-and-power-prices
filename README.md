@@ -34,3 +34,7 @@ The figures were taken out of these publications and written in one form. Prices
 - Hong Kong: Consumer Council, [oil price watch](https://www.consumer.org.hk/pricewatch/oilwatch/opendata/oilprice.json), [data.gov.hk terms](https://data.gov.hk/en/terms-and-conditions)
 
 The licence of each source holds for its figures. There is no warranty: check a price with its source before you rely on it.
+
+## Local verification
+
+See [E.D.I.T.H. checks](docs/EDITH.md) for local setup and pull request verification.
