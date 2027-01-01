@@ -1,4 +1,4 @@
-fuel-and-power-prices|1|2026-12-31
+fuel-and-power-prices|1|2027-01-01
 canada|2026-11
 gas|St. John's, Newfoundland and Labrador|1773|1834|2494
 gas|Charlottetown and Summerside, Prince Edward Island|1678|1867|2395
@@ -112,7 +112,7 @@ fuel|FI|EUR|2083|2424|2026-12-28
 fuel|FR|EUR|1944|1909|2026-12-28
 fuel|GB|GBP|1483|1817|2026-12-21
 fuel|GR|EUR|1894|1795|2026-12-28
-fuel|HK|HKD|34720|36830|2026-12-27
+fuel|HK|HKD|34720|36630|2027-01-01
 fuel|HR|EUR|1607|1795|2026-12-28
 fuel|HU|HUF|575292|654405|2026-12-28
 fuel|IE|EUR|1672|1838|2026-12-28
